@@ -4,6 +4,11 @@ x64 Installer
 VERSION : jdk-25.0.5.0.3_windows-x64_bin
 SET UP 
 
+SET UP DIRECTORY
+C:\Program Files\Java\jdk-25.0.5.1
+
+
+
 STEP 2 : DOWNLOAD SOURCE VA GIAI NEN FILE
 https://github.com/NguyenTungLam411/ML-DRUG-MINING/blob/main/hms-drug-association.zip
  
@@ -34,8 +39,74 @@ C:\Program Files\Apache\apache-maven-3.8.9
  
 
 STEP 7 : CONFIG ENVIRONMENT VARIABLES 
+Win + R → sysdm.cpl → Advanced → Environment Variables
+
+Windows
+Open:
+Environment Variables
+
+Create these system variables:
+
+Variable
+
+Value
+
+JAVA_HOME
+
+C:\Program Files\Java\jdk-25
+
+MAVEN_HOME
+
+C:\Program Files\Apache\apache-maven-3.8.9
 
 
-STEP 3 : command prompt  
-C:\Users\lamnt>curl.exe -i -X POST "http://localhost:8080/api/prescriptions/mine"
-C:\Users\lamnt>curl.exe -i -X POST "http://localhost:8080/api/prescriptions/mine?minSupport=0.25&minConfidence=0.5&minLift=0.5"
+Create these user variables for LAM NGUYEN :
+
+PATH
+%JAVA_HOME%\bin
+%MAVEN_HOME%\bin
+
+CLICK OK 
+
+
+
+STEP 8 : VERIFY JAVA AND MAVEN
+
+
+C:\Users\LAM NGUYEN>echo %JAVA_HOME%
+C:\Users\LAM NGUYEN>java -version
+C:\Users\LAM NGUYEN>javac -version
+C:\Users\LAM NGUYEN>echo %MAVEN_HOME%
+C:\Users\LAM NGUYEN\Apache\apache-maven-3.8.9-bin\apache-maven-3.8.9
+
+C:\Users\LAM NGUYEN>where mvn
+C:\Users\LAM NGUYEN\Apache\apache-maven-3.8.9-bin\apache-maven-3.8.9\bin\mvn
+C:\Users\LAM NGUYEN\Apache\apache-maven-3.8.9-bin\apache-maven-3.8.9\bin\mvn.cmd
+
+C:\Users\LAM NGUYEN>mvn -version
+
+STEP 9 : BUILD
+C:\Users\LAM NGUYEN>cd "C:\Users\LAM NGUYEN\Desktop\hms-drug-association"
+
+C:\Users\LAM NGUYEN\Desktop\hms-drug-association>
+C:\Users\LAM NGUYEN\Desktop\hms-drug-association>mvn clean install
+
+Verify pom.xml exists:
+
+
+cmd
+dir pom.xml
+
+STEP 10 : RUN APP
+cd "C:\Users\LAM NGUYEN\Desktop\hms-drug-association\hms-drug-association"
+type pom.xml
+
+mvn spring-boot:run
+
+Then open your browser:
+
+http://localhost:8080 
+
+DONE
+
+
