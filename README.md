@@ -43,8 +43,6 @@ HMS Drug Association is a project developed as part of the ML Drug Mining projec
 
 📂 Project Structure
 
-text
-  
   hms-drug-association/
   
   │
