@@ -26,14 +26,18 @@ Application execution
 
 Please refer to:
 
-RUN_GUIDE.md
+HUONGDANRUN.txt
 
 Project Structure
-text
+
+
 hms-drug-association/
 ├── pom.xml
+
 ├── src/
-├── RUN_GUIDE.md
+
+├── HUONGDANRUN.txt
+
 └── README.md
 
 Author
