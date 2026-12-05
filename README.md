@@ -15,42 +15,52 @@
 HMS Drug Association is a project developed as part of the ML Drug Mining project, focusing on drug association analysis.
 
 🛠️ Technologies
-Technology	Version
-☕ Java JDK	25
-🏗️ Apache Maven	3.8.9
+    
+    ☕ Java JDK	25
+
+    🏗️ Apache Maven	3.8.9
+
+
 🚀 Getting Started
-Download or clone this repository.
-Follow the installation and setup instructions in HUONGDANRUN.txt.
-Build and run the application using the provided instructions.
+    
+    Download or clone this repository.
+    
+    Follow the installation and setup instructions in HUONGDANRUN.txt.
+    
+    Build and run the application using the provided instructions.
+
 📖 Run Guide
 
-For detailed instructions, please refer to:
+      For detailed instructions, please refer to:  📄 HUONGDANRUN.txt
 
-📄 HUONGDANRUN.txt
+      The guide covers:
+  
+          + Java JDK installation
+          + Maven installation and configuration
+          + Environment variables setup    
+          + Project building
+          + Application execution
 
-The guide covers:
-
-Java JDK installation
-Maven installation and configuration
-Environment variables setup
-Project building
-Application execution
 📂 Project Structure
+
 text
-hms-drug-association/
-│
-├── pom.xml
-├── src/
-├── HUONGDANRUN.txt
-└── README.md
+  
+  hms-drug-association/
+  
+  │
+
+  ├── pom.xml
+
+  ├── src/
+
+  ├── HUONGDANRUN.txt
+  
+  └── README.md
 
 👨‍💻 Author
 
 Nguyen Tung Lam
 
-📜 License
-
-See the repository for license information.
 
 <p align="center">
 Made with ☕ Java and ❤️
